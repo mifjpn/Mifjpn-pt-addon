@@ -1,0 +1,81 @@
+{
+  "biomes": {
+    "default": {
+      "water_surface_color": "#268CD9",
+      "water_surface_transparency": 0.62,
+      "water_fog_color": "#268CD9",
+      "water_fog_distance": 48,
+      "fog_identifier": "mifjpn:fog_default"
+    },
+    "ocean": {
+      "water_surface_color": "#1E7AC7",
+      "water_fog_color": "#134E8A",
+      "water_fog_distance": 56,
+      "fog_identifier": "mifjpn:fog_default"
+    },
+    "deep_ocean": {
+      "water_surface_color": "#1864AC",
+      "water_fog_color": "#0E3C6E",
+      "water_fog_distance": 52,
+      "fog_identifier": "mifjpn:fog_default"
+    },
+    "warm_ocean": {
+      "water_surface_color": "#2AB8E8",
+      "water_fog_color": "#1E96C8",
+      "water_fog_distance": 64,
+      "fog_identifier": "mifjpn:fog_default"
+    },
+    "swampland": {
+      "water_surface_color": "#4C6E58",
+      "water_fog_color": "#354F3E",
+      "water_fog_distance": 24,
+      "fog_identifier": "mifjpn:fog_default"
+    },
+    "mangrove_swamp": {
+      "water_surface_color": "#3F6B5E",
+      "water_fog_color": "#2B4D42",
+      "water_fog_distance": 24,
+      "fog_identifier": "mifjpn:fog_default"
+    },
+    "desert": {
+      "fog_identifier": "mifjpn:fog_desert"
+    },
+    "desert_hills": {
+      "fog_identifier": "mifjpn:fog_desert"
+    },
+    "mesa": {
+      "fog_identifier": "mifjpn:fog_desert"
+    },
+    "savanna": {
+      "fog_identifier": "mifjpn:fog_desert"
+    },
+    "ice_plains": {
+      "fog_identifier": "mifjpn:fog_snowy"
+    },
+    "cold_taiga": {
+      "fog_identifier": "mifjpn:fog_snowy"
+    },
+    "frozen_ocean": {
+      "water_surface_color": "#22589C",
+      "fog_identifier": "mifjpn:fog_snowy"
+    },
+    "hell": {
+      "fog_identifier": "mifjpn:fog_nether"
+    },
+    "crimson_forest": {
+      "fog_identifier": "mifjpn:fog_nether"
+    },
+    "warped_forest": {
+      "fog_identifier": "mifjpn:fog_nether"
+    },
+    "soulsand_valley": {
+      "fog_identifier": "mifjpn:fog_nether"
+    },
+    "basalt_deltas": {
+      "fog_identifier": "mifjpn:fog_nether"
+    },
+    "the_end": {
+      "fog_identifier": "mifjpn:fog_the_end"
+    }
+  }
+}

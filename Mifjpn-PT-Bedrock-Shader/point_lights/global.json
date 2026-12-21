@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:point_light_settings": {
+    "colors": {
+      "minecraft:torch": "#FF8538",
+      "minecraft:wall_torch": "#FF8538",
+      "minecraft:lantern": "#FF8E42",
+      "minecraft:campfire": "#FF7A29",
+      "minecraft:soul_torch": "#4CE8F5",
+      "minecraft:soul_lantern": "#4CE8F5",
+      "minecraft:soul_campfire": "#4CE8F5",
+      "minecraft:glowstone": "#FFBD66",
+      "minecraft:shroomlight": "#FF944D",
+      "minecraft:sea_lantern": "#B8F2E6",
+      "minecraft:end_rod": "#F4ECFF",
+      "minecraft:lava": "#FF5E1A",
+      "minecraft:flowing_lava": "#FF5E1A",
+      "minecraft:magma": "#FF4814",
+      "minecraft:redstone_torch": "#FF2A1A",
+      "minecraft:lit_redstone_lamp": "#FFA24C",
+      "minecraft:crying_obsidian": "#8A3DFF",
+      "minecraft:amethyst_cluster": "#B37BFF",
+      "minecraft:ochre_froglight": "#FFE082",
+      "minecraft:verdant_froglight": "#98F5B1",
+      "minecraft:pearlescent_froglight": "#F5A6E8"
+    }
+  }
+}

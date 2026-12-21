@@ -1,0 +1,96 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:color_grading_settings": {
+    "description": {
+      "identifier": "mifjpn:filmic_grading"
+    },
+    "color_grading": {
+      "midtones": {
+        "contrast": [
+          1.03,
+          1.03,
+          1.03
+        ],
+        "gain": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "gamma": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "saturation": [
+          1.05,
+          1.05,
+          1.05
+        ]
+      },
+      "highlights": {
+        "highlightsMin": 0.65,
+        "contrast": [
+          0.98,
+          0.98,
+          0.98
+        ],
+        "gain": [
+          0.99,
+          0.99,
+          1.0
+        ],
+        "gamma": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "saturation": [
+          0.98,
+          0.98,
+          0.98
+        ]
+      },
+      "shadows": {
+        "shadowsMax": 0.25,
+        "contrast": [
+          1.02,
+          1.02,
+          1.04
+        ],
+        "gain": [
+          1.0,
+          1.01,
+          1.03
+        ],
+        "gamma": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "saturation": [
+          1.02,
+          1.02,
+          1.04
+        ]
+      }
+    },
+    "tone_mapping": {
+      "operator": "hable"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:pbr_fallback_settings": {
+    "blocks": {
+      "global_metalness_emissive_roughness": [
+        0.0,
+        0.0,
+        0.82
+      ]
+    },
+    "actors": {
+      "global_metalness_emissive_roughness": [
+        0.0,
+        0.0,
+        0.78
+      ]
+    },
+    "items": {
+      "global_metalness_emissive_roughness": [
+        0.0,
+        0.0,
+        0.72
+      ]
+    },
+    "particles": {
+      "global_metalness_emissive_roughness": [
+        0.0,
+        0.0,
+        0.85
+      ]
+    }
+  }
+}

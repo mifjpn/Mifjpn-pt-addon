@@ -1,0 +1,19 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:lighting_settings": {
+    "description": {
+      "identifier": "mifjpn:nether_lighting"
+    },
+    "ambient": {
+      "illuminance": 0.14,
+      "color": [
+        214,
+        92,
+        54
+      ]
+    },
+    "emissive": {
+      "desaturation": 0.08
+    }
+  }
+}

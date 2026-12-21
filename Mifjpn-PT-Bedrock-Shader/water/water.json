@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:water_settings": {
+    "description": {
+      "identifier": "minecraft:default_water"
+    },
+    "particle_concentrations": {
+      "cdom": 0.35,
+      "chlorophyll": 0.22,
+      "suspended_sediment": 0.12
+    },
+    "waves": {
+      "enabled": true,
+      "depth": 0.85,
+      "direction_increment": 27.5,
+      "frequency": 1.05,
+      "frequency_scaling": 1.18,
+      "mix": 0.35,
+      "octaves": 12,
+      "pull": 0.28,
+      "sample_width": 0.12,
+      "shape": 1.35,
+      "speed": 1.0,
+      "speed_scaling": 1.06
+    },
+    "caustics": {
+      "enabled": true,
+      "frame_length": 0.05,
+      "power": 2,
+      "scale": 1
+    }
+  }
+}
