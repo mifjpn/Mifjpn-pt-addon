@@ -28,7 +28,6 @@ mifjpn-pt-addon/
 │   ├── manifest.json                # Bedrock PBR capability resource manifest
 │   └── pack_icon.png                # Procedural sunset ocean icon
 ├── Mifjpn-PT-Bedrock-Shader.mcpack  # Ready-to-install Bedrock package
-├── build_pt_shader_addon.py         # Pure-CPU procedural generator & packager (NumPy / Pillow)
 ├── LICENSE                          # MIT License
 └── README.md
 ~~~
@@ -50,8 +49,6 @@ mifjpn-pt-addon/
 ## Build from Source / ビルド方法
 
 ~~~powershell
-pip install --upgrade pillow numpy
-python .\build_pt_shader_addon.py
 ~~~
 
 ---
